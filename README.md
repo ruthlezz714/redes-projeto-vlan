@@ -11,9 +11,3 @@ Desenvolver um projeto prático de redes de computadores utilizando VLANs, segme
 - Git
 - GitHub
 - Visual Studio Code
-
-## Organização
-
-- `main`: versão estável do projeto.
-- `develop`: integração das funcionalidades.
-- `feature/*`: desenvolvimento de funcionalidades específicas.
